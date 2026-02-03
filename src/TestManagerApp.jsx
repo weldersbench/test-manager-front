@@ -5,7 +5,7 @@ import React, { useState, useEffect, useCallback } from 'react';
 // --- CONFIGURAÇÃO E CONSTANTES ---
 
 // URL base da sua API Spring Boot (Rodando no IntelliJ, porta 8080)
-const API_BASE_URL = 'http://localhost:8080/api'; 
+const API_BASE_URL = 'https://manage-test-26vm.onrender.com/api'; 
 
 // Status de Execução (devem corresponder ao Enum StatusExecucao no Java)
 const STATUS = {
